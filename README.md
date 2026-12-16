@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 <img src="assets/github_social_preview.png" alt="MetaFix Banner" width="100%" />
 
@@ -8,14 +8,14 @@
 
 **Công cụ xử lý EXIF, gắn GPS, đồng bộ ảnh chỉnh App, đổi tên chuẩn 4 hãng & chuyển đổi RAW/HEIC siêu tốc — 100% Offline, Miễn phí, Không nén ảnh.**
 
-[![Phiên bản mới nhất](https://img.shields.io/github/v/release/shiguang73/metafix-releases?style=for-the-badge&color=d95712&label=Phi%C3%AAn%20b%E1%BA%A3n%20m%E1%BB%9Bi%20nh%E1%BA%A5t)](https://github.com/shiguang73/metafix-releases/releases/latest)
-[![Lượt tải](https://img.shields.io/github/downloads/shiguang73/metafix-releases/total?style=for-the-badge&color=0e7a4b&label=L%C6%B0%E1%BB%A3t%20t%E1%BA%A3i)](https://github.com/shiguang73/metafix-releases/releases/latest)
-[![Android](https://img.shields.io/badge/Android-10%2B-3ddc84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/shiguang73/metafix-releases/releases/latest)
+[![Phiên bản mới nhất](https://img.shields.io/github/v/release/shiguang73/MetaFix?style=for-the-badge&color=d95712&label=Phi%C3%AAn%20b%E1%BA%A3n%20m%E1%BB%9Bi%20nh%E1%BA%A5t)](https://github.com/shiguang73/MetaFix/releases/latest)
+[![Lượt tải](https://img.shields.io/github/downloads/shiguang73/MetaFix/total?style=for-the-badge&color=0e7a4b&label=L%C6%B0%E1%BB%A3t%20t%E1%BA%A3i)](https://github.com/shiguang73/MetaFix/releases/latest)
+[![Android](https://img.shields.io/badge/Android-10%2B-3ddc84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/shiguang73/MetaFix/releases/latest)
 [![Offline](https://img.shields.io/badge/100%25_Offline-Kh%C3%B4ng_qu%E1%BA%A3ng_c%C3%A1o-191c23?style=for-the-badge)](#cam-kết-riêng-tư--bảo-mật)
 
 <br/>
 
-### 👉 [TẢI XUỐNG FILE APK MỚI NHẤT TẠI ĐÂY (Releases)](https://github.com/shiguang73/metafix-releases/releases/latest) 👈
+### 👉 [TẢI XUỐNG FILE APK MỚI NHẤT TẠI ĐÂY (Releases)](https://github.com/shiguang73/MetaFix/releases/latest) 👈
 
 </div>
 
@@ -78,7 +78,7 @@
 ## Hướng dẫn cài đặt & Cập nhật
 
 ### Cài đặt lần đầu
-1. Vào trang [**Releases mới nhất**](https://github.com/shiguang73/metafix-releases/releases/latest) và tải file **`MetaFix_vX.X.X.apk`**.
+1. Vào trang [**Releases mới nhất**](https://github.com/shiguang73/MetaFix/releases/latest) và tải file **`MetaFix_vX.X.X.apk`**.
 2. Mở file `.apk` vừa tải → nếu Android hỏi, chọn **Cài đặt ứng dụng không xác định** (*Install unknown apps*) cho trình duyệt / trình quản lý tệp của bạn.
 3. Mở MetaFix và cấp quyền truy cập bộ nhớ (*Quản lý tất cả tệp*) để app có thể đọc/ghi trực tiếp metadata trên ảnh & video gốc.
 
@@ -97,7 +97,7 @@
 
 ## Báo lỗi & Đề xuất tính năng
 
-Nếu gặp lỗi trên dòng máy cụ thể hoặc muốn đề xuất tính năng mới, bạn có thể tạo ticket tại mục [**Issues**](https://github.com/shiguang73/metafix-releases/issues/new/choose).
+Nếu gặp lỗi trên dòng máy cụ thể hoặc muốn đề xuất tính năng mới, bạn có thể tạo ticket tại mục [**Issues**](https://github.com/shiguang73/MetaFix/issues/new/choose).
 
 <div align="center">
   <sub>Phát triển bởi <strong>ShiGuang</strong> · Múi giờ chuẩn Việt Nam (+07:00)</sub>
