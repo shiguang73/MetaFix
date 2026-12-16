@@ -1,0 +1,31 @@
+name: Báo lỗi (Bug Report)
+description: Báo cáo lỗi xảy ra khi sử dụng ứng dụng MetaFix Android
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: app_version
+    attributes:
+      label: Phiên bản MetaFix
+      placeholder: "VD: v2.1.2"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Dòng máy & Phiên bản Android
+      placeholder: "VD: Samsung S25 Ultra · Android 15 (One UI 7)"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Mô tả lỗi & Cách tái hiện
+      placeholder: "Bạn thao tác ở chức năng nào (Gắn GPS / Chuyển đổi / Đổi tên / Đồng bộ)? Định dạng tệp là gì (.jpg, .heic, .mp4, .dng...)?"
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Ảnh chụp màn hình (nếu có)
+      placeholder: "Kéo thả ảnh chụp màn hình vào đây..."

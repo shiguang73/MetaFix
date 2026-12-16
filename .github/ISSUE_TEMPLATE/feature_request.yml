@@ -1,0 +1,17 @@
+name: Đề xuất tính năng (Feature Request)
+description: Góp ý tính năng mới hoặc cải tiến giao diện cho MetaFix
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Mô tả tính năng bạn mong muốn
+      placeholder: "Bạn muốn MetaFix bổ sung hoặc cải thiện điều gì?"
+    validations:
+      required: true
+  - type: textarea
+    id: usecase
+    attributes:
+      label: Tình huống sử dụng thực tế
+      placeholder: "Tính năng này giúp ích gì cho quy trình quản lý ảnh/video của bạn?"
